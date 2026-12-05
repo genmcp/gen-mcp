@@ -69,7 +69,7 @@
         }
       }
     },
-    "/features/top": {
+    "/top-feature": {
       "get": {
         "summary": "Get top feature",
         "description": "Returns the feature with the most upvotes",

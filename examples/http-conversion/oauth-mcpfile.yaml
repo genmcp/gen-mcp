@@ -41,7 +41,7 @@ tools:
   invocation:
     http:
       method: GET
-      url: http://localhost:9090/features/top
+      url: http://localhost:9090/top-feature
   name: get_features-top
   title: Get top feature
   requiredScopes:

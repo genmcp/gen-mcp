@@ -77,7 +77,7 @@ var (
 func main() {
 	mux := http.NewServeMux()
 
-	mux.HandleFunc("GET /features/top", getTopFeature)
+	mux.HandleFunc("GET /top-feature", getTopFeature)
 	mux.HandleFunc("GET /features/{id}", getFeatureDetails)
 	mux.HandleFunc("POST /features", addFeature)
 	mux.HandleFunc("POST /features/vote", voteForFeature)
@@ -90,7 +90,7 @@ func main() {
 
 	fmt.Println("Feature request server starting on :9090")
 	fmt.Println("Endpoints:")
-	fmt.Println("  GET    /features/top      	 	  - Get most voted feature (summary)")
+	fmt.Println("  GET    /top-feature      	 	  - Get most voted feature (summary)")
 	fmt.Println("  GET    /features/{id}     	 	  - Get feature details")
 	fmt.Println("  POST   /features          	 	  - Add new feature")
 	fmt.Println("  POST   /features/vote     	 	  - Vote for a feature")

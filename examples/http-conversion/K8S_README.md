@@ -52,7 +52,7 @@ ko apply -f config/deployment.yaml -f config/service.yaml
 
 The API will be available internally in the cluster with endpoints:
 - `GET /features` - List all features (summaries only, sorted by upvotes)
-- `GET /features/top` - Get the highest-voted feature (summary only)
+- `GET /top-feature` - Get the highest-voted feature (summary only)
 - `GET /features/{id}` - Get detailed information about a specific feature
 - `POST /features` - Add a new feature request
 - `POST /features/vote` - Vote for a feature (increases upvotes)

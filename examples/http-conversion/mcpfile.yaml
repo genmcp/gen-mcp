@@ -49,7 +49,7 @@ tools:
   invocation:
     extends:
       extend:
-        url: /features/top
+        url: /top-feature
       from: baseApi
       override:
         method: GET
