@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Fixed
+- Changed the ambiguous `/features/top` endpoint in the `http-conversion` example to `/top-feature` so it no longer conflicts with `/features/{id}` (#147)
 - OpenAPI converter now falls back to `summary` when `description` is absent (#320)
 
 ### Added

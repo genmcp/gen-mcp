@@ -34,7 +34,7 @@ tools:
   invocation:
     http:
       method: GET
-      url: http://feature-request-demo-default.apps.rosa.ozsht-2wqkz-4rk.36d8.p3.openshiftapps.com/features/top
+      url: http://feature-request-demo-default.apps.rosa.ozsht-2wqkz-4rk.36d8.p3.openshiftapps.com/top-feature
   name: features_top-get
   title: Get top feature
 - description: Returns detailed information about a specific feature

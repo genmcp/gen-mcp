@@ -44,7 +44,7 @@ This tutorial uses a simple **Feature Request API** that manages product feature
 | Method | Endpoint             | Description                   |
 |--------|----------------------|-------------------------------|
 | GET    | `/features`          | List all features (summaries) |
-| GET    | `/features/top`      | Get most-voted feature        |
+| GET    | `/top-feature`      | Get most-voted feature        |
 | GET    | `/features/{id}`     | Get detailed feature by ID    |
 | POST   | `/features`          | Create new feature request    |
 | POST   | `/features/vote`     | Vote for a feature            |
@@ -77,7 +77,7 @@ You should see:
 ```
 Feature request server starting on :9090
 Endpoints:
-  GET    /features/top          - Get most voted feature (summary)
+  GET    /top-feature          - Get most voted feature (summary)
   GET    /features/{id}         - Get feature details
   POST   /features              - Add new feature
   ...
